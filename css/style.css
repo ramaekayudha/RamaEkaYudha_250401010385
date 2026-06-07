@@ -1,0 +1,343 @@
+/* =====================================================
+CURRICULUM VITAE - RAMA EKA YUDHA
+THEME UNSIA
+===================================================== */
+:root {
+--primary: #003B8E;
+--secondary: #0057D9;
+--accent: #FFC72C;
+--light: #F5F7FA;
+--dark: #1E293B;
+--white: #FFFFFF;
+}
+
+/* =====================================================
+RESET
+===================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+body {
+font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+background: var(--light);
+color: #333;
+line-height: 1.7;
+}
+
+a {
+text-decoration: none;
+transition: 0.3s;
+}
+a:hover {
+opacity: 0.85;
+}
+
+/* =====================================================
+HEADER
+===================================================== */
+.hero-section {
+background: linear-gradient(
+135deg,
+var(--primary),
+var(--secondary)
+);
+color: white;
+padding: 30px 0;
+box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+.hero-name {
+font-size: 42px;
+font-weight: 700;
+margin-bottom: 10px;
+}
+.hero-job {
+color: var(--accent);
+font-weight: 700;
+margin-bottom: 10px;
+}
+.hero-instansi {
+font-size: 22px;
+margin-bottom: 20px;
+}
+.hero-desc {
+font-size: 16px;
+}
+.profile-photo {
+width: 180px;
+height: 180px;
+object-fit: cover;
+border-radius: 50%;
+border: 6px solid var(--accent);
+background: white;
+box-shadow: 0 0 20px rgba(255,199,44,0.5);
+}
+
+/* =====================================================
+KONTEN UTAMA
+===================================================== */
+main {
+margin-top: 30px;
+}
+section {
+background: white;
+padding: 25px;
+margin-bottom: 25px;
+border-left: 6px solid var(--accent);
+border-radius: 10px;
+box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+section h2 {
+color: var(--primary);
+font-weight: 700;
+margin-bottom: 20px;
+}
+section h4 {
+color: var(--secondary);
+margin-top: 20px;
+margin-bottom: 10px;
+}
+section p {
+text-align: justify;
+margin-bottom: 15px;
+}
+
+/* =====================================================
+SIDEBAR
+===================================================== */
+.sidebar-card {
+background: var(--primary);
+color: white;
+border-radius: 10px;
+padding: 20px;
+margin-bottom: 25px;
+box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.sidebar-card h3 {
+color: var(--accent);
+margin-bottom: 15px;
+padding-bottom: 8px;
+border-bottom: 2px solid var(--accent);
+}
+.sidebar-card ul {
+padding-left: 20px;
+}
+.sidebar-card li {
+margin-bottom: 8px;
+}
+.sidebar-card p {
+margin-bottom: 10px;
+}
+.sidebar-card a {
+color: white;
+}
+.sidebar-card a:hover {
+color: var(--accent);
+}
+
+/* =====================================================
+TABLE
+===================================================== */
+.table {
+margin-top: 15px;
+}
+.table th {
+background: var(--primary);
+color: white;
+vertical-align: middle;
+}
+.table td {
+vertical-align: middle;
+}
+
+/* =====================================================
+LIST
+===================================================== */
+ul li,
+ol li {
+margin-bottom: 8px;
+}
+
+/* =====================================================
+GALERI
+===================================================== */
+.gallery {
+display: flex;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;
+gap: 20px;
+margin-top: 20px;
+}
+
+.gallery img {
+width: 180px;
+height: 180px;
+object-fit: contain;
+background: white;
+padding: 10px;
+border: 2px solid #ddd;
+border-radius: 10px;
+transition: 0.3s;
+}
+.gallery img:hover {
+transform: scale(1.05);
+border-color: var(--accent);
+}
+
+/* =====================================================
+FORM KOMENTAR
+===================================================== */
+#commentForm label {
+font-weight: 600;
+}
+#commentForm input,
+#commentForm textarea {
+border-radius: 8px;
+}
+.btn-primary {
+background: var(--primary);
+border: none;
+}
+.btn-primary:hover {
+background: var(--secondary);
+}
+.btn-warning {
+background: var(--accent);
+border: none;
+color: black;
+font-weight: 600;
+}
+.btn-warning:hover {
+background: #ffb700;
+}
+
+/* =====================================================
+HASIL KOMENTAR
+===================================================== */
+.comment-item {
+background: white;
+border-left: 5px solid var(--accent);
+padding: 15px;
+margin-bottom: 15px;
+border-radius: 10px;
+box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.comment-item h5 {
+color: var(--primary);
+margin-bottom: 8px;
+}
+
+/* =====================================================
+FOOTER
+===================================================== */
+footer {
+background: var(--primary);
+color: white;
+text-align: center;
+padding: 25px;
+margin-top: 40px;
+}
+footer p {
+margin: 5px;
+}
+
+/* =====================================================
+RESPONSIVE TABLET
+===================================================== */
+@media (max-width: 992px) {
+.hero-section {
+    text-align: center;
+    padding: 25px 0;
+}
+.hero-name {
+    font-size: 34px;
+    margin-top: 15px;
+}
+.hero-job {
+    font-size: 22px;
+}
+.hero-instansi {
+    font-size: 18px;
+}
+.profile-photo {
+    width: 160px;
+    height: 160px;
+    margin-bottom: 20px;
+}
+.gallery img {
+    width: 150px;
+    height: 150px;
+}
+}
+
+/* =====================================================
+RESPONSIVE MOBILE
+===================================================== */
+@media (max-width: 768px) {
+.hero-name {
+    font-size: 28px;
+}
+.hero-job {
+    font-size: 18px;
+}
+.hero-instansi {
+    font-size: 16px;
+}
+.hero-desc {
+    font-size: 14px;
+}
+.profile-photo {
+    width: 140px;
+    height: 140px;
+}
+section {
+    padding: 20px;
+}
+section h2 {
+    font-size: 22px;
+}
+.gallery img {
+    width: 120px;
+    height: 120px;
+}
+}
+
+/* =====================================================
+RESPONSIVE SMALL MOBILE
+===================================================== */
+@media (max-width: 576px) {
+.hero-name {
+    font-size: 24px;
+}
+.hero-job {
+    font-size: 16px;
+}
+.hero-instansi {
+    font-size: 15px;
+}
+.hero-desc {
+    font-size: 13px;
+}
+.profile-photo {
+    width: 120px;
+    height: 120px;
+}
+.gallery img {
+    width: 100px;
+    height: 100px;
+}
+footer {
+    padding: 20px 10px;
+    font-size: 14px;
+}
+}
+
+/* =====================================================
+SMOOTH SCROLL
+===================================================== */
+html {
+scroll-behavior: smooth;
+}
